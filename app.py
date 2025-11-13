@@ -58,7 +58,7 @@ df_renamed["Period"] = df_renamed["Year"].apply(
 )
 
 # ---------- TITLE & DESCRIPTION ---------- #
-st.title("Handwashing and Childbed Fever: The Semmelweis Case")
+st.title("From Crisis to Cure: Analyzing the Impact of Handwashing (1841–1849)")
 
 st.markdown(
     """
@@ -95,13 +95,6 @@ highlight_period = st.sidebar.checkbox(
     value=True,
 )
 
-st.sidebar.markdown(
-    """
-    ---
-    **Note:** Some code & text in this app were assisted by ChatGPT
-    (per assignment guidelines).
-    """
-)
 
 # Apply filters
 filtered = df_renamed[
